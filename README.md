@@ -1,3 +1,4 @@
 # CriticalSapcetimeLargeD
-This repository acompanies the paper "Analytic discrete self-similar solutions of Einstein-Klein-Gordon at large D" (https://arxiv.org/abs/2601.14358) and contains a Mathematica notebook (NNNLOlargeD.nb) to compute discretely self-similar solutions in Einstein–Klein–Gordon theory in the large D approximation. 
-In addition it contains a number of data files and corresponding plot script (plotsLargeD.ipynb) that reproduces the figures in the paper.
+This repository accompanies the paper **“Analytic discrete self-similar solutions of Einstein–Klein–Gordon at large D”** ([https://arxiv.org/abs/2601.14358](https://arxiv.org/abs/2601.14358)).
+
+It contains a *Mathematica* notebook (`NNNLOlargeD.nb`) for computing discretely self-similar solutions in Einstein–Klein–Gordon theory within the large-D approximation. In addition, the repository includes several data files together with a corresponding plotting script (`plotsLargeD.ipynb`) that reproduces the figures presented in the paper.
